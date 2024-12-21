@@ -23,9 +23,9 @@
 ## Конвертеры в стандартной поставке
 
 Полный список и исходные коды всех доступных конвертеров можно найти 
-[тут](/impruver/converters):
+[тут](https://github.com/EvilFreelancer/impruver/blob/main//impruver/converters):
 
-* [conversations_to_messages](/impruver/converters/conversations_to_messages.py)
+* [conversations_to_messages](https://github.com/EvilFreelancer/impruver/blob/main//impruver/converters/conversations_to_messages.py)
 
     На входе:
     
@@ -39,7 +39,7 @@
     [{"role": "user", "content": "human text"}, {"role": "assistant", "content": "bot text"}]
     ```
 
-* [dialog_to_messages](/impruver/converters/dialog_to_messages.py)
+* [dialog_to_messages](https://github.com/EvilFreelancer/impruver/blob/main//impruver/converters/dialog_to_messages.py)
 
     На входе:
     
@@ -53,7 +53,7 @@
     [{"role": "user", "content": "user text"}, {"role": "assistant", "content": "assistant text"}]
     ```
 
-* [instruction_to_messages](/impruver/converters/instruction_to_messages.py)
+* [instruction_to_messages](https://github.com/EvilFreelancer/impruver/blob/main//impruver/converters/instruction_to_messages.py)
 
     На входе:
     
