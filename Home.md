@@ -1,1 +1,1 @@
-Welcome to the impruver wiki!
+Документация проекта `impruver`
