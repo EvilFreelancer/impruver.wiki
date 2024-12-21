@@ -40,7 +40,7 @@ datasets:
 При желании вы можете описать свои функции конвертации и указать в конфигурации к ним путь относительно скрипта для
 комбинирования датасета, или же например функции из других пакетов сигнатурах которых совместима с `impruver`.
 
-Подробнее о конвертерах [тут](https://github.com/EvilFreelancer/impruver/blob/main/./converter.md).
+Подробнее о конвертерах [тут](https://github.com/EvilFreelancer/impruver/blob/main/https://github.com/EvilFreelancer/impruver/blob/main/./converter.md).
 
 ### Параметр `split`
 
